@@ -52,12 +52,12 @@ y() {
   local tmp cwd
   tmp=$(mktemp -t yazi-cwd.XXXXXX) || return
   command yazi "$@" --cwd-file="$tmp"
-  local status=$?
+  local ret=$?
   if cwd=$(command cat -- "$tmp") && [[ -n $cwd && $cwd != $PWD ]]; then
-    builtin cd -- "$cwd" || status=$?
+    builtin cd -- "$cwd" || ret=$?
   fi
   command rm -f -- "$tmp"
-  return $status
+  return $ret
 }
 
 p() {

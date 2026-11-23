@@ -4,6 +4,6 @@
 "aqua:modem-dev/hunk" = "latest"
 node = "22.23.4"
 "npm:ctx7" = "latest"
-"npm:@opencode/cli" = { version = "latest", allow_builds = ["@opencode/cli"] }
+opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
 "npm:@opencode/browse" = { version = "latest", allow_low_downloads = true }
 pnpm = "latest"
