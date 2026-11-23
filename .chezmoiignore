@@ -1,5 +1,6 @@
 README.md
 .config/lazygit/state.yml
+.config/nvim/lazy-lock.json
 # Keep Omarchy's system Fastfetch configuration instead of installing a user override.
 {{ if lookPath "omarchy" }}
 .config/fastfetch
