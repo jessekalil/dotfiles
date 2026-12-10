@@ -1,4 +1,4 @@
-bindkey -v
+bindkey -e
 setopt COMBINING_CHARS INTERACTIVE_COMMENTS EXTENDED_GLOB AUTO_CD CHASE_LINKS
 setopt NO_HASH_CMDS NO_HASH_DIRS
 unsetopt BEEP
@@ -34,7 +34,7 @@ bindkey '^[[Z' reverse-menu-complete
 zmodload zsh/complist
 # Preserve ordinary completion as fzf-completion's fallback; fzf binds Tab
 # after this file is loaded and handles the ** trigger itself.
-bindkey -M viins '^I' expand-or-complete
+bindkey -M emacs '^I' expand-or-complete
 bindkey -M menuselect '^[[Z' reverse-menu-complete
 
 if (( $+commands[fzf] && $+commands[fd] )); then
