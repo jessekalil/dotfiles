@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "system",
+    "mode": "dark"
+  },
+  "keybinds": {
+    "leader": "ctrl+o",
+    "session.tab.previous": ["ctrl+shift+tab", "ctrl+shift+left"],
+    "session.tab.next": ["ctrl+tab", "ctrl+shift+right"]
+  },
+  "diffs": {
+    "wrap": "word"
+  },
+  "session": {
+    "sidebar": "hide",
+    "scrollbar": false,
+    "thinking": "show",
+    "verbosity": "low",
+    "new_location": "launch",
+    "grouping": "auto",
+    "permissions": "prompt"
+  },
+  "animations": true,
+  "tabs": {
+    "indicators": "status",
+    "mode": "auto"
+  },
+  "attention": {
+    "notifications": true
+  }
+}
