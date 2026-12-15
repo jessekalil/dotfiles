@@ -23,11 +23,17 @@ if [[ -z ${LS_COLORS:-} ]] && (( $+commands[dircolors] )); then
 fi
 zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 
-bindkey '^[[A' history-search-backward
-bindkey '^[[B' history-search-forward
+autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
+bindkey '^[[A' up-line-or-beginning-search
+bindkey '^[[B' down-line-or-beginning-search
+bindkey '^[OA' up-line-or-beginning-search
+bindkey '^[OB' down-line-or-beginning-search
 bindkey '^[[C' forward-char
 bindkey '^[[D' backward-char
 bindkey '^[[1;5C' forward-word
+bindkey '^[[1;5D' backward-word
 bindkey '^[[Z' reverse-menu-complete
 
 # Load menu support for Zsh's regular completion menu.
